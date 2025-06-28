@@ -1,0 +1,105 @@
+{
+	"info": {
+		"_postman_id": "5d40e158-b6f4-403f-8808-9fc0aa4934dc",
+		"name": "OAuth",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Azure AD  Oauth Backend Token",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "nbandle.ICEDSAPI.2023_06_25.12_14_38_681.6O..zJkCACCA..8ff7c7c18e",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "client_id",
+							"value": "f9ba32fe-22af-49b2-b3b6-ed49d3405f5e",
+							"type": "default"
+						},
+						{
+							"key": "client_secret",
+							"value": "Yy88Q~W~xfRDRjAPXH6b3l.7lJe6Uk-G~34JmbW5",
+							"type": "default"
+						},
+						{
+							"key": "scope",
+							"value": "api://f9ba32fe-22af-49b2-b3b6-ed49d3405f5e/.default",
+							"type": "default"
+						},
+						{
+							"key": "grant_type",
+							"value": "client_credentials",
+							"type": "default"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://login.microsoftonline.com/bb4bff52-ae30-44da-a339-e8f65e152735/oauth2/v2.0/token",
+					"protocol": "https",
+					"host": [
+						"login",
+						"microsoftonline",
+						"com"
+					],
+					"path": [
+						"bb4bff52-ae30-44da-a339-e8f65e152735",
+						"oauth2",
+						"v2.0",
+						"token"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "OAuth GetProducts",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6Il9qTndqZVNudlRUSzhYRWRyNVFVUGtCUkxMbyIsImtpZCI6Il9qTndqZVNudlRUSzhYRWRyNVFVUGtCUkxMbyJ9.eyJhdWQiOiJhcGk6Ly9mOWJhMzJmZS0yMmFmLTQ5YjItYjNiNi1lZDQ5ZDM0MDVmNWUiLCJpc3MiOiJodHRwczovL3N0cy53aW5kb3dzLm5ldC9iYjRiZmY1Mi1hZTMwLTQ0ZGEtYTMzOS1lOGY2NWUxNTI3MzUvIiwiaWF0IjoxNzUxMTMxMzA2LCJuYmYiOjE3NTExMzEzMDYsImV4cCI6MTc1MTEzNTIwNiwiYWlvIjoiazJSZ1lPam12djdWT2I3TlJFcnl6bTVPcjlwdkFBPT0iLCJhcHBpZCI6ImY5YmEzMmZlLTIyYWYtNDliMi1iM2I2LWVkNDlkMzQwNWY1ZSIsImFwcGlkYWNyIjoiMSIsImlkcCI6Imh0dHBzOi8vc3RzLndpbmRvd3MubmV0L2JiNGJmZjUyLWFlMzAtNDRkYS1hMzM5LWU4ZjY1ZTE1MjczNS8iLCJvaWQiOiI4N2EyNDFhOS0zMjEzLTQ1YjMtODFkNi1mNzg0OWQyYjljNjQiLCJyaCI6IjEuQVNzQVV2OUx1ekN1MmtTak9lajJYaFVuTmY0eXV2bXZJckpKczdidFNkTkFYMTdDQUFBckFBLiIsInN1YiI6Ijg3YTI0MWE5LTMyMTMtNDViMy04MWQ2LWY3ODQ5ZDJiOWM2NCIsInRpZCI6ImJiNGJmZjUyLWFlMzAtNDRkYS1hMzM5LWU4ZjY1ZTE1MjczNSIsInV0aSI6ImpBaE85YWtKbTBHN3FjRHAwVWxTQUEiLCJ2ZXIiOiIxLjAiLCJ4bXNfZnRkIjoibng5eXNZSW1qWFRwZHpVU05EMXoxWElvVXJMOHFsVTNLVXAwZ0Ridmo0TUJhMjl5WldGemIzVjBhQzFrYzIxeiJ9.FDoVq5zVtd-9tI01hnQO2avMPBZQbtLhFwmZzXcBtp8e3JxfSSCKK_r3aCtF23vw-cDGklGCgEIgosqkaJrMYLrpMoAYppYlcRAh7KCF78aAy1opkcdpkGZ04gCANI6-pJMN9Ae5JAPMHHk4Vo1TtnDnG2Ur9XrsOaQUZdXX1ri7ZQPSaPjw_IO3nalx1kWPB76lrMJNZYCm_ml7KGx9Ru7gY67KnMs04Jkcw2yyh4pbcsfO2Wu7UXG79wnsO5noIN84o6YGyDAfqxNROKFgqi8PW7ftann44jcf6UWNAULXO1P4s0_Fwz2nzu2wEDk9efTqTWK8AUDL9Yb107c1sQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:7273/gateway/product/GetProducts",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7273",
+					"path": [
+						"gateway",
+						"product",
+						"GetProducts"
+					]
+				},
+				"description": "OAuth GetProducts"
+			},
+			"response": []
+		}
+	]
+}

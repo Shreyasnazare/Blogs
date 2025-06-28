@@ -1,0 +1,48 @@
+﻿{
+  "GlobalConfiguration": {
+    "BaseUrl": "https://localhost:7273" // Public URL of API GATEWAY
+  },
+  "Routes": [
+    {
+      "UpstreamPathTemplate": "/gateway/product/{everything}", // Public Endpoint   // here {everything} means the endpoint method name
+      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ], // PUBLIC VERB
+      "DownstreamPathTemplate": "/api/product/{everything}", // private url for products api to which the request will be redirected
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost", // url of private  product api
+          "Port": 7138 // port of private  product api
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "AzureAD",
+        "AllowedScopes": []
+      },
+      "AddHeadersToRequest": {
+        "X-User-Id": "{Claims.sub}",
+        "X-Email": "{Claims.email}"
+      }
+
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/user/{everything}", // Public Endpoint   // here {everything} means the endpoint method name
+      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ], // PUBLIC VERB
+      "DownstreamPathTemplate": "/api/user/{everything}", // private url for user api
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost", // url of private user api
+          "Port": 7179 // port of private  user api
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "AzureAD",
+        "AllowedScopes": []
+      },
+      "AddHeadersToRequest": {
+        "X-User-Id": "{Claims.sub}",
+        "X-Email": "{Claims.email}"
+      }
+    }
+  ]
+}
