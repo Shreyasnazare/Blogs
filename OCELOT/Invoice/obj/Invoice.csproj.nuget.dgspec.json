@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\Project Self\\Mini\\OCELOT\\Invoice\\Invoice.csproj": {}
+    "E:\\GIT HUB\\Blog\\OCELOT\\Invoice\\Invoice.csproj": {}
   },
   "projects": {
-    "E:\\Project Self\\Mini\\OCELOT\\Invoice\\Invoice.csproj": {
+    "E:\\GIT HUB\\Blog\\OCELOT\\Invoice\\Invoice.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\Project Self\\Mini\\OCELOT\\Invoice\\Invoice.csproj",
+        "projectUniqueName": "E:\\GIT HUB\\Blog\\OCELOT\\Invoice\\Invoice.csproj",
         "projectName": "Invoice",
-        "projectPath": "E:\\Project Self\\Mini\\OCELOT\\Invoice\\Invoice.csproj",
+        "projectPath": "E:\\GIT HUB\\Blog\\OCELOT\\Invoice\\Invoice.csproj",
         "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-        "outputPath": "E:\\Project Self\\Mini\\OCELOT\\Invoice\\obj\\",
+        "outputPath": "E:\\GIT HUB\\Blog\\OCELOT\\Invoice\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\Project Self\\Mini\\OCELOT\\Products\\Products.csproj",
+      "projectUniqueName": "E:\\GIT HUB\\Blog\\OCELOT\\Products\\Products.csproj",
       "projectName": "Products",
-      "projectPath": "E:\\Project Self\\Mini\\OCELOT\\Products\\Products.csproj",
+      "projectPath": "E:\\GIT HUB\\Blog\\OCELOT\\Products\\Products.csproj",
       "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-      "outputPath": "E:\\Project Self\\Mini\\OCELOT\\Products\\obj\\",
+      "outputPath": "E:\\GIT HUB\\Blog\\OCELOT\\Products\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

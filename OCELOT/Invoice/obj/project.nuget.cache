@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "5y2LA/E/cLJDlyLj53FpbVt5QSypcgGDaMy7qvW5LU0UfgxOm2Qym+l5TsCtJZGvrATUGZsR1yMOdcTQ3TQLWg==",
+  "dgSpecHash": "fpw4tcXguveR/BsTHuz1n3I9zCDScbfE6tFNmh0k7sgt1P4dKv/eRyth90urXvUaOxUFpuZG3agSEKRW41pKWg==",
   "success": true,
-  "projectFilePath": "E:\\Project Self\\Mini\\OCELOT\\Invoice\\Invoice.csproj",
+  "projectFilePath": "E:\\GIT HUB\\Blog\\OCELOT\\Invoice\\Invoice.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

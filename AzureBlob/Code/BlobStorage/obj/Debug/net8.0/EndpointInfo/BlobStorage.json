@@ -1,0 +1,34 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "BlobStorage",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Blob/BlobUpload": {
+      "post": {
+        "tags": [
+          "Blob"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Blob/BlobDownload": {
+      "post": {
+        "tags": [
+          "Blob"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}

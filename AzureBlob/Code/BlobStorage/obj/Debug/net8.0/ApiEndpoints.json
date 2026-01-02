@@ -1,0 +1,22 @@
+[
+  {
+    "ContainingType": "BlobStorage.Controllers.BlobController",
+    "Method": "BlobDownload",
+    "RelativePath": "api/Blob/BlobDownload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BlobStorage.Controllers.BlobController",
+    "Method": "BlobUpload",
+    "RelativePath": "api/Blob/BlobUpload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

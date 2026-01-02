@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\Project Self\\Mini\\OCELOT\\APIGateway\\APIGateway.csproj",
+      "projectUniqueName": "E:\\GIT HUB\\Blog\\OCELOT\\APIGateway\\APIGateway.csproj",
       "projectName": "APIGateway",
-      "projectPath": "E:\\Project Self\\Mini\\OCELOT\\APIGateway\\APIGateway.csproj",
+      "projectPath": "E:\\GIT HUB\\Blog\\OCELOT\\APIGateway\\APIGateway.csproj",
       "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-      "outputPath": "E:\\Project Self\\Mini\\OCELOT\\APIGateway\\obj\\",
+      "outputPath": "E:\\GIT HUB\\Blog\\OCELOT\\APIGateway\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
