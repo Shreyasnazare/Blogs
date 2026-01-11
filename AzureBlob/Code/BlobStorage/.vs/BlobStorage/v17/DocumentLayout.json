@@ -122,8 +122,7 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-02T12:33:52.662Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-02T12:33:52.662Z"
             },
             {
               "$type": "Document",
@@ -133,7 +132,7 @@
               "RelativeDocumentMoniker": "Controllers\\BlobController.cs",
               "ToolTip": "E:\\GIT HUB\\Blog\\AzureBlob\\Code\\BlobStorage\\Controllers\\BlobController.cs",
               "RelativeToolTip": "Controllers\\BlobController.cs",
-              "ViewState": "AgIAACgAAAAAzczMzMwuwDMAAABCAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAZ2ZmZmYSwDMAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-02T12:10:57.732Z",
               "EditorCaption": ""
@@ -141,15 +140,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "BlobStorage",
+              "Title": "BlobStorage.csproj",
               "DocumentMoniker": "E:\\GIT HUB\\Blog\\AzureBlob\\Code\\BlobStorage\\BlobStorage.csproj",
               "RelativeDocumentMoniker": "BlobStorage.csproj",
               "ToolTip": "E:\\GIT HUB\\Blog\\AzureBlob\\Code\\BlobStorage\\BlobStorage.csproj",
               "RelativeToolTip": "BlobStorage.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-02T11:28:50.305Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-02T11:28:50.305Z"
             },
             {
               "$type": "Document",
@@ -161,8 +159,7 @@
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAD4vw0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-02T11:18:49.491Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-02T11:18:49.491Z"
             }
           ]
         },
