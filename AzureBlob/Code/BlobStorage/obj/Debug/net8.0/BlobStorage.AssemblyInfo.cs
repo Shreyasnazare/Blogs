@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BlobStorage")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+119cb89e918218d6ce4a6613c727cdd879786ec0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e651aabfeaef59f695e7326b97a3b00b7fe17537")]
 [assembly: System.Reflection.AssemblyProductAttribute("BlobStorage")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BlobStorage")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
