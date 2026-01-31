@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "BD3IPQeapgbaOlh5EDBpCHfnFH7b20COITv1UFScXbw=",
+  "Source": "DockerExample",
+  "BasePath": "_content/DockerExample",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

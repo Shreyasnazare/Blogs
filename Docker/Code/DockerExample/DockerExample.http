@@ -1,0 +1,6 @@
+@DockerExample_HostAddress = http://localhost:5242
+
+GET {{DockerExample_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
