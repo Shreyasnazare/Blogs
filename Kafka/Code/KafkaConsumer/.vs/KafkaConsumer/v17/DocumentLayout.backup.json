@@ -1,0 +1,216 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaConsumer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E576D491-B0DD-4694-9916-E05A9F55B8D2}|KafkaConsumer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaconsumer\\service\\kafkaconsumerworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E576D491-B0DD-4694-9916-E05A9F55B8D2}|KafkaConsumer.csproj|solutionrelative:service\\kafkaconsumerworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E576D491-B0DD-4694-9916-E05A9F55B8D2}|KafkaConsumer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaconsumer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E576D491-B0DD-4694-9916-E05A9F55B8D2}|KafkaConsumer.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E576D491-B0DD-4694-9916-E05A9F55B8D2}|KafkaConsumer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaconsumer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E576D491-B0DD-4694-9916-E05A9F55B8D2}|KafkaConsumer.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E576D491-B0DD-4694-9916-E05A9F55B8D2}|KafkaConsumer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaconsumer\\model\\consumermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E576D491-B0DD-4694-9916-E05A9F55B8D2}|KafkaConsumer.csproj|solutionrelative:model\\consumermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E576D491-B0DD-4694-9916-E05A9F55B8D2}|KafkaConsumer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaconsumer\\service\\helperclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E576D491-B0DD-4694-9916-E05A9F55B8D2}|KafkaConsumer.csproj|solutionrelative:service\\helperclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E576D491-B0DD-4694-9916-E05A9F55B8D2}|KafkaConsumer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaconsumer\\kafkaconsumer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E576D491-B0DD-4694-9916-E05A9F55B8D2}|KafkaConsumer.csproj|solutionrelative:kafkaconsumer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 23,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaConsumer\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaConsumer\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T16:57:40.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConsumerModel.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaConsumer\\Model\\ConsumerModel.cs",
+              "RelativeDocumentMoniker": "Model\\ConsumerModel.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaConsumer\\Model\\ConsumerModel.cs",
+              "RelativeToolTip": "Model\\ConsumerModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T13:01:15.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KafkaConsumerWorker.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaConsumer\\Service\\KafkaConsumerWorker.cs",
+              "RelativeDocumentMoniker": "Service\\KafkaConsumerWorker.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaConsumer\\Service\\KafkaConsumerWorker.cs",
+              "RelativeToolTip": "Service\\KafkaConsumerWorker.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAnwEAAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T12:50:47.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaConsumer\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaConsumer\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-08T12:45:40.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HelperClass.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaConsumer\\Service\\HelperClass.cs",
+              "RelativeDocumentMoniker": "Service\\HelperClass.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaConsumer\\Service\\HelperClass.cs",
+              "RelativeToolTip": "Service\\HelperClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T12:44:37.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "KafkaConsumer",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaConsumer\\KafkaConsumer.csproj",
+              "RelativeDocumentMoniker": "KafkaConsumer.csproj",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaConsumer\\KafkaConsumer.csproj",
+              "RelativeToolTip": "KafkaConsumer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-08T12:43:52.572Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 65,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
