@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "KafkaProducer.Controllers.ProducerController",
+    "Method": "BookAppointment",
+    "RelativePath": "api/Producer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "KafkaProducer.Models.AppointmentReq",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

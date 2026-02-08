@@ -1,0 +1,250 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaproducer\\controllers\\producercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|solutionrelative:controllers\\producercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaproducer\\services\\appointmentproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|solutionrelative:services\\appointmentproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaproducer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaproducer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaproducer\\services\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|solutionrelative:services\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaproducer\\models\\appointmentevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|solutionrelative:models\\appointmentevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaproducer\\services\\iappointmenteventproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|solutionrelative:services\\iappointmenteventproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|e:\\git hub\\blog\\kafka\\code\\kafkaproducer\\kafkaproducer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7EF1E1EC-4ACA-4E2C-9046-237200F3F343}|KafkaProducer.csproj|solutionrelative:kafkaproducer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 21,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProducerController.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\Controllers\\ProducerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProducerController.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\Controllers\\ProducerController.cs",
+              "RelativeToolTip": "Controllers\\ProducerController.cs",
+              "ViewState": "AgIAAAoAAAAAODMzMzPjvxoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T17:19:41.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppointmentProducer.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\Services\\AppointmentProducer.cs",
+              "RelativeDocumentMoniker": "Services\\AppointmentProducer.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\Services\\AppointmentProducer.cs",
+              "RelativeToolTip": "Services\\AppointmentProducer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T17:42:33.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\Services\\Helper.cs",
+              "RelativeDocumentMoniker": "Services\\Helper.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\Services\\Helper.cs",
+              "RelativeToolTip": "Services\\Helper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T17:21:12.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T17:57:31.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-08T06:41:30.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IAppointmentEventProducer.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\Services\\IAppointmentEventProducer.cs",
+              "RelativeDocumentMoniker": "Services\\IAppointmentEventProducer.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\Services\\IAppointmentEventProducer.cs",
+              "RelativeToolTip": "Services\\IAppointmentEventProducer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T17:39:11.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppointmentEvent.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\Models\\AppointmentEvent.cs",
+              "RelativeDocumentMoniker": "Models\\AppointmentEvent.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\Models\\AppointmentEvent.cs",
+              "RelativeToolTip": "Models\\AppointmentEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T17:40:04.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KafkaProducer",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\KafkaProducer.csproj",
+              "RelativeDocumentMoniker": "KafkaProducer.csproj",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Kafka\\Code\\KafkaProducer\\KafkaProducer.csproj",
+              "RelativeToolTip": "KafkaProducer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-07T17:39:43.306Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 65,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
