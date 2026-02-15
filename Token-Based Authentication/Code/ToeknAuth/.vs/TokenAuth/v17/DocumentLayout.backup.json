@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\data\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:data\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\data\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:data\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/DESKTOP_8HV2EKU_MSSQLSERVER01/TokenAuth/True/SqlTable/dbo.RefreshTokens.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\data\\models\\authresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:data\\models\\authresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\data\\models\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:data\\models\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Migrations\\20260215104600_refreshtokensTableAdded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260215104600_refreshtokensTableAdded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\toeknauth.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:toeknauth.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\data\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:data\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\tokenauth.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:tokenauth.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|e:\\git hub\\blog\\token-based authentication\\code\\toeknauth\\migrations\\20260215071919_idnetitytablesadded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E022E99B-6E66-4222-AE20-E13011DEA725}|TokenAuth.csproj|solutionrelative:migrations\\20260215071919_idnetitytablesadded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 21,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthenticationController.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAAKEAAAAAZmZmZmYWwLYAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T08:31:51.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Data\\Models\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\RefreshToken.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Data\\Models\\RefreshToken.cs",
+              "RelativeToolTip": "Data\\Models\\RefreshToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T10:10:57.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Data\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\ApplicationUser.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Data\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Data\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T06:53:20.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:48:05.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAABAZmZmZmYkwB8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T06:43:17.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260215104600_refreshtokensTableAdded.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Migrations\\20260215104600_refreshtokensTableAdded.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260215104600_refreshtokensTableAdded.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Migrations\\20260215104600_refreshtokensTableAdded.cs",
+              "RelativeToolTip": "Migrations\\20260215104600_refreshtokensTableAdded.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T10:46:00.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "dbo.RefreshTokens [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/DESKTOP_8HV2EKU_MSSQLSERVER01/TokenAuth/True/SqlTable/dbo.RefreshTokens.sql",
+              "ToolTip": "dbo.RefreshTokens [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-15T10:55:17.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-15T07:22:58.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthResult.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Data\\Models\\AuthResult.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\AuthResult.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Data\\Models\\AuthResult.cs",
+              "RelativeToolTip": "Data\\Models\\AuthResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:22:10.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterUser.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Data\\Models\\RegisterUser.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\RegisterUser.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Data\\Models\\RegisterUser.cs",
+              "RelativeToolTip": "Data\\Models\\RegisterUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T08:45:06.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T06:38:51.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TokenAuth",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\TokenAuth.csproj",
+              "RelativeDocumentMoniker": "TokenAuth.csproj",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\TokenAuth.csproj",
+              "RelativeToolTip": "TokenAuth.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-15T07:48:37.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ToeknAuth.http",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\ToeknAuth.http",
+              "RelativeDocumentMoniker": "ToeknAuth.http",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\ToeknAuth.http",
+              "RelativeToolTip": "ToeknAuth.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-02-15T07:49:22.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Data\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\Login.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Data\\Models\\Login.cs",
+              "RelativeToolTip": "Data\\Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:10:41.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAABEAAABAMzMzMzMbwBAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-15T07:49:30.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20260215071919_IdnetityTablesAdded.cs",
+              "DocumentMoniker": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Migrations\\20260215071919_IdnetityTablesAdded.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260215071919_IdnetityTablesAdded.cs",
+              "ToolTip": "E:\\GIT HUB\\Blog\\Token-Based Authentication\\Code\\ToeknAuth\\Migrations\\20260215071919_IdnetityTablesAdded.cs",
+              "RelativeToolTip": "Migrations\\20260215071919_IdnetityTablesAdded.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T07:19:20.112Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 65,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

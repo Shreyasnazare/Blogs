@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "TokenAuth.Controllers.AuthenticationController",
+    "Method": "Login",
+    "RelativePath": "api/Authentication/LoginUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "oReq",
+        "Type": "TokenAuth.Data.Models.Login",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TokenAuth.Controllers.AuthenticationController",
+    "Method": "RefreshUserToken",
+    "RelativePath": "api/Authentication/RefreshUserToken",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "oReq",
+        "Type": "TokenAuth.Data.Models.RefreshTokenRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TokenAuth.Controllers.AuthenticationController",
+    "Method": "Register",
+    "RelativePath": "api/Authentication/register-user",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "oUserRegister",
+        "Type": "TokenAuth.Data.Models.RegisterUser",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TokenAuth.Controllers.HomeController",
+    "Method": "Get",
+    "RelativePath": "api/Home/Get",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
