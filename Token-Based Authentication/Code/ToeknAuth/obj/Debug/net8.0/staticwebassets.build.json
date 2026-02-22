@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Clitfnubv+idm6gFU9KmTqtiagzE7DVwB6WCM2Hhj88=",
+  "Source": "TokenAuth",
+  "BasePath": "_content/TokenAuth",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
