@@ -1,0 +1,14 @@
+---
+# This yaml is used to create a load balancer service that will be exposed to internet and route requests to pod with label pod-info
+apiVersion: v1
+kind: Service                     # kind should be service
+metadata:
+  name: demo-service              # this will be name of service
+  namespace: development          # name space in which service will be created
+spec:
+  selector:
+    app: pod-info                  # will route the request to pods that are labelled 'pod-info'
+  ports:
+    - port: 8080                     # port of this load blancer service 
+      targetPort: 3000             # port of the pod to which traffic to be routed 
+  type: LoadBalancer               # type should be LoadBalancer   

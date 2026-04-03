@@ -1,0 +1,36 @@
+--- 
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pod-info-deployment
+  namespace: development       # will create pod in development space , this development name space should already exists before creating pod
+  labels:
+    app: pod-info
+spec:
+  replicas: 3   # 3 pods will be created
+  selector:
+    matchLabels:
+      app: pod-info
+  template:
+    metadata:
+      labels:
+        app: pod-info
+    spec:
+      containers:
+      - name: pod-info-container                # name of container
+        image: kimschles/pod-info-app:latest    # container image that needs to be run in pod  
+        ports:
+        - containerPort: 3000
+        env:                                   # env is used to specify the environmant variables
+          - name: POD_NAME                             
+            valueFrom:
+              fieldRef:
+                fieldPath: metadata.name
+          - name: POD_NAMESPACE
+            valueFrom:
+              fieldRef:
+                fieldPath: metadata.namespace
+          - name: POD_IP
+            valueFrom:
+              fieldRef:
+                fieldPath: status.podIP
